@@ -1,0 +1,39 @@
+{
+	"$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+	"version": 1,
+	"projects": {
+		"@connected-ng/common.organization-units": {
+			"projectType": "library",
+			"root": "projects/connected-ng/common.organization-units",
+			"sourceRoot": "projects/connected-ng/common.organization-units/src",
+			"prefix": "cn",
+			"architect": {
+				"build": {
+					"builder": "@angular-devkit/build-angular:ng-packagr",
+					"options": {
+						"project": "projects/connected-ng/common.organization-units/ng-package.json"
+					},
+					"configurations": {
+						"production": {
+							"tsConfig": "projects/connected-ng/common.organization-units/tsconfig.lib.prod.json"
+						},
+						"development": {
+							"tsConfig": "projects/connected-ng/common.organization-units/tsconfig.lib.json"
+						}
+					},
+					"defaultConfiguration": "production"
+				},
+				"test": {
+					"builder": "@angular/build:karma",
+					"options": {
+						"polyfills": [
+							"zone.js",
+							"zone.js/testing"
+						],
+						"tsConfig": "projects/connected-ng/common.organization-units/tsconfig.spec.json"
+					}
+				}
+			}
+		}
+	}
+}

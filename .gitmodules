@@ -1,0 +1,16 @@
+[submodule "src/ConnectedNg.StyleKit"]
+	path = src/ConnectedNg.StyleKit
+	url = git@github.com:ConnectedFoundation/ConnectedNg.StyleKit.git
+	branch = develop
+[submodule "src/ConnectedNg.Core"]
+	path = src/ConnectedNg.Core
+	url = git@github.com:ConnectedFoundation/ConnectedNg.Core.git
+	branch = develop
+[submodule "src/ConnectedNg.Layouts"]
+	path = src/ConnectedNg.Layouts
+	url = git@github.com:ConnectedFoundation/ConnectedNg.Layouts.git
+	branch = develop
+[submodule "src/ConnectedNg.Components"]
+	path = src/ConnectedNg.Components
+	url = git@github.com:ConnectedFoundation/ConnectedNg.Components.git
+	branch = develop

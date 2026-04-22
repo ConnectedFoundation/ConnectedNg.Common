@@ -1,0 +1,39 @@
+{
+	"$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+	"version": 1,
+	"projects": {
+		"@connected-ng/Common.costCenters": {
+			"projectType": "library",
+			"root": "projects/connected-ng/common.cost-centers",
+			"sourceRoot": "projects/connected-ng/common.cost-centers/src",
+			"prefix": "cn",
+			"architect": {
+				"build": {
+					"builder": "@angular-devkit/build-angular:ng-packagr",
+					"options": {
+						"project": "projects/connected-ng/common.cost-centers/ng-package.json"
+					},
+					"configurations": {
+						"production": {
+							"tsConfig": "projects/connected-ng/common.cost-centers/tsconfig.lib.prod.json"
+						},
+						"development": {
+							"tsConfig": "projects/connected-ng/common.cost-centers/tsconfig.lib.json"
+						}
+					},
+					"defaultConfiguration": "production"
+				},
+				"test": {
+					"builder": "@angular/build:karma",
+					"options": {
+						"polyfills": [
+							"zone.js",
+							"zone.js/testing"
+						],
+						"tsConfig": "projects/connected-ng/common.cost-centers/tsconfig.spec.json"
+					}
+				}
+			}
+		}
+	}
+}

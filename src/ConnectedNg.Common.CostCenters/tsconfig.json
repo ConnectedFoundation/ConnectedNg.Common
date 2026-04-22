@@ -1,0 +1,23 @@
+{
+	"compileOnSave": false,
+	"compilerOptions": {
+		"paths": {
+			"@connected-ng/Common.costCenters": [
+				"./dist/connected-ng/common.cost-centers"
+			]
+		},
+		"outDir": "./dist/out-tsc",
+		"strict": true,
+		"target": "ES2022",
+		"module": "preserve"
+	},
+	"files": [],
+	"references": [
+		{
+			"path": "./projects/connected-ng/common.cost-centers/tsconfig.lib.json"
+		},
+		{
+			"path": "./projects/connected-ng/common.cost-centers/tsconfig.spec.json"
+		}
+	]
+}

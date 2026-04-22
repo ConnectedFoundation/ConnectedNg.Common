@@ -1,0 +1,8 @@
+packages:
+   # Library source folders
+   - "ConnectedNg.StyleKit/src"
+   - "ConnectedNg.Core/src"
+   - "ConnectedNg.Layouts/src"
+   - "ConnectedNg.Components/src"
+   - "ConnectedNg.Common.OrganizationUnits"
+   - "ConnectedNg.Common.CostCenters"

@@ -1,0 +1,23 @@
+{
+	"compileOnSave": false,
+	"compilerOptions": {
+		"paths": {
+			"@connected-ng/CommonOrganizationUnits": [
+				"./dist/connected-ng/common-organization-units"
+			]
+		},
+		"outDir": "./dist/out-tsc",
+		"strict": true,
+		"target": "ES2022",
+		"module": "preserve"
+	},
+	"files": [],
+	"references": [
+		{
+			"path": "./projects/connected-ng/common-organization-units/tsconfig.lib.json"
+		},
+		{
+			"path": "./projects/connected-ng/common-organization-units/tsconfig.spec.json"
+		}
+	]
+}

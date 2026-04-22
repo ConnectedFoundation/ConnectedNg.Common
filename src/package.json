@@ -1,0 +1,46 @@
+{
+	"name": "@connected-ng/common",
+	"version": "1.0.0",
+	"private": true,
+	"description": "@connected-ng/common",
+	"scripts": {
+		"test:all": "pnpm -r test",
+		"clean": "pnpm -r exec -- npx rimraf dist node_modules && npx rimraf node_modules pnpm-lock.yaml",
+		"build:style-kit": "pnpm --filter @connected-ng/style-kit build",
+		"watch:style-kit": "pnpm --filter @connected-ng/style-kit watch",
+		"build:core": "pnpm --filter @connected-ng/core build",
+		"watch:core": "pnpm --filter @connected-ng/core watch",
+		"build:layouts": "pnpm --filter @connected-ng/layouts build",
+		"watch:layouts": "pnpm --filter @connected-ng/layouts watch",
+		"build:components": "pnpm --filter @connected-ng/components build",
+		"watch:components": "pnpm --filter @connected-ng/components watch",
+		"build:common.organization-units": "pnpm --filter @connected-ng/common.organization-units build",
+		"watch:common.organization-units": "pnpm --filter @connected-ng/common.organization-units watch",
+		"build:common": "pnpm --filter \"@connected-ng/common.*\" build",
+		"build:deps": "pnpm --filter @connected-ng/style-kit build && pnpm --filter @connected-ng/core build && pnpm --filter @connected-ng/layouts build && pnpm --filter @connected-ng/components build",
+		"build:common.cost-centers": "pnpm --filter @connected-ng/common.cost-centers build",
+		"watch:common.cost-centers": "pnpm --filter @connected-ng/common.cost-centers watch"
+	},
+	"engines": {
+		"node": ">=18.0.0",
+		"pnpm": ">=10.0.0"
+	},
+	"pnpm": {
+		"overrides": {
+			"@angular/animations": "~21.0.0",
+			"@angular/cdk": "~21.0.0",
+			"@angular/common": "~21.0.0",
+			"@angular/compiler": "~21.0.0",
+			"@angular/core": "~21.0.0",
+			"@angular/forms": "~21.0.0",
+			"@angular/material": "~21.0.0",
+			"@angular/platform-browser": "~21.0.0",
+			"@angular/platform-browser-dynamic": "~21.0.0",
+			"@angular/router": "~21.0.0",
+			"@angular-devkit/build-angular": "~21.0.0",
+			"@angular/cli": "~21.0.0",
+			"@angular/compiler-cli": "~21.0.0",
+			"ng-packagr": "~21.0.0"
+		}
+	}
+}
